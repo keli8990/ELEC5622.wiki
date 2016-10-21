@@ -14,5 +14,6 @@ The recording function provided by WebRTC, this allows doctors is able to view p
 ## Web RTC
 
 # Team members list and contribution
+Please from the link for [detailed information](https://github.com/keli8990/ELEC5622/wiki/Team).
 
 # Conclusion of project
