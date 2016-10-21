@@ -6,4 +6,4 @@ Besides, the user can subscribe more than one doctor from the website. In other 
 The recording function provided by WebRTC, this allows doctors is able to view patients’ status remotely. WebRTC doesn’t need any specific requirement and installation. Moreover, the code for recording, which responses for maintaining call histories between each patient and doctor. Thus, hospital communications can be built and integrated with the healthcare WebRTC project.
 
 # Key workds
-`e-Health kit``WebRTC``Biological signal``Remote diagnostics`
+`e-Health kit` `WebRTC` `Biological signal` `Remote diagnostics`
