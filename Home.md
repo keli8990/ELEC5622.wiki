@@ -17,7 +17,7 @@ User data shall be classified according to the username and password, so that ea
 Besides, the user can subscribe more than one doctor from the website. In other words, users are able to send their health information (like ECG, EMG parameter) and a short video to describe their symptoms to doctor visually. Also, the patients’ clinical history will be saved as digital format, doctors will take both the health parameters and the video content into account to present a relative accurate diagnosis.<br><br>
 The recording function provided by WebRTC, this allows doctors is able to view patients’ status remotely. WebRTC doesn’t need any specific requirement and installation. Moreover, the code for recording, which responses for maintaining call histories between each patient and doctor. Thus, hospital communications can be built and integrated with the healthcare WebRTC project.
 
-**Key workds: **
+**Key workds:** 
 `e-Health kit` `WebRTC` `Biological signal` `Remote diagnostics`
 
 # Requirements
