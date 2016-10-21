@@ -1,4 +1,4 @@
-**Welcome to the ELEC5622 wiki!**
+**Welcome to the E-Health Monitor by WebRTC wiki!**
 
 -----
 # Context
