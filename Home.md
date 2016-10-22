@@ -12,7 +12,7 @@
 -----
 
 <h1 name="title1">Concept of project</h1>
-User data shall be classified according to the username and password, so that each user is able to login on the system and view their personal health data. Each user has different types of health information. All these raw health data are measured by E-Health devices, like Glucometer Sensor, Patient Position Sensor (Accelerometer), Electrocardiogram Sensor (ECG) and Electromyography Sensor (EMG). According to the usage of data, it will be analysed separately. For each type of data, the system already has a normal range. If the user’s personal data exceed/below the range, the system will send an alert to the user. Thus, user’s body features can be monitored.<br><br>
+User data shall be classified according to the username and password, so that each user is able to log in on the system and view their personal health data. Each user has different types of health information. All these raw health data are measured by E-Health devices, like Glucometer Sensor, Patient Position Sensor (Accelerometer), Electrocardiogram Sensor (ECG) and Electromyography Sensor (EMG). According to the usage of data, it will be analysed separately. For each type of data, the system already has a normal range. If the user’s personal data exceed/below the range, the system will send an alert to the user. Thus, user’s body features can be monitored.<br><br>
 Besides, the user can subscribe more than one doctor from the website. In other words, users are able to send their health information (like ECG, EMG parameter) and a short video to describe their symptoms to doctor visually. Also, the patients’ clinical history will be saved as digital format, doctors will take both the health parameters and the video content into account to present a relative accurate diagnosis.<br><br>
 The recording function provided by WebRTC, this allows doctors is able to view patients’ status remotely. WebRTC doesn’t need any specific requirement and installation. Moreover, the code for recording, which responses for maintaining call histories between each patient and doctor. Thus, hospital communications can be built and integrated with the healthcare WebRTC project.
 
@@ -20,11 +20,26 @@ The recording function provided by WebRTC, this allows doctors is able to view p
 `e-Health kit` `WebRTC` `Biological signal` `Remote diagnostics`
 
 <h1 name="title2">Requirements</h1>
+To meet the user’s demand, the system needs to have two different access to entering in, one for the doctor, the other for ordinary users. Users who log in as different identities can enter in different main interfaces to get different functions.<br ><br >
+ For doctors:
+*     Enter the login system according to the username, password and doctor identity.
+*     View information for all users who the doctor are responsible for, including personal basic information, symptoms description and health data records.
+*     A small talk session can be built to communicate with users.
+*     Check out appointments schedule in the personal calendar.
+
+<br>
+ For ordinary users:
+*     Enter the login system according to the username, password and user identity.
+*     Personal health data, heart rate and skin conductivity data from galvanic skin response sensor, can be recorded and stored in the database.
+*     View personal basic information and health parameters, highlight the abnormal parameters.
+*     Update own information and data.
+*     Have a small talk with the doctor.
+
 
 <h1 name="title3">Features</h1>
 
 <h1 name="title4">Technical Overview</h1>
-There are two main technology used in the project, one of them is the e-Health Sensor Platform with Arduino Shield, another is the Web RTC.
+There are two main technologies used in the project, one of them is the e-Health Sensor Platform with Arduino Shield, another is the Web RTC.
 ### Arduino e-Health Kit
 The e-Health Sensor Shield allows Arduino users to perform biometric and medical applications where body monitoring is needed by using 5 different sensors. This information can be used to monitor in real time the state of a patient or to get sensitive data in order to be subsequently analysed for medical diagnosis. Biometric information gathered can be wirelessly sent using any of the 6 connectivity options available: Wi-Fi, 3G, GPRS, Bluetooth, 802.15.4 and ZigBee depending on the application. With those sensor, we are able to acquire biological signal, such as ECG. Electrocardiogram Sensor (ECG) has grown to be one of the most commonly used medical tests in modern medicine. Its utility in the diagnosis of a myriad of cardiac pathologies ranging from myocardial ischemia and infarction to syncope and palpitations has been invaluable to clinicians for decades. The accuracy of the ECG depends on the condition being tested. A heart problem may not always show up on the ECG. Some heart conditions never produce any specific ECG changes. ECG leads are attached to the body while the patient lies flat on a bed or table.
 ### Web RTC
