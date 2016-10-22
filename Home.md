@@ -32,6 +32,7 @@ To meet the user’s demand, the system needs to have two different access to en
 *     Enter the login system according to the username, password and user identity.
 *     Personal health data, heart rate and skin conductivity data from galvanic skin response sensor, can be recorded and stored in the database.
 *     View personal basic information and health parameters, highlight the abnormal parameters.
+*     Some recommendations and news for personal health and related health data.
 *     Update own information and data.
 *     Have a small talk with the doctor.
 
