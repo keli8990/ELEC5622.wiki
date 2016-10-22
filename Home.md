@@ -26,8 +26,9 @@ The recording function provided by WebRTC, this allows doctors is able to view p
 <h1 name="title4">Technical Overview</h1>
 There are two main technology used in the project, one of them is the e-Health Sensor Platform with Arduino Shield, another is the Web RTC.
 ### Arduino e-Health Kit
-
+The e-Health Sensor Shield allows Arduino users to perform biometric and medical applications where body monitoring is needed by using 5 different sensors. This information can be used to monitor in real time the state of a patient or to get sensitive data in order to be subsequently analysed for medical diagnosis. Biometric information gathered can be wirelessly sent using any of the 6 connectivity options available: Wi-Fi, 3G, GPRS, Bluetooth, 802.15.4 and ZigBee depending on the application. With those sensor, we are able to acquire biological signal, such as ECG. Electrocardiogram Sensor (ECG) has grown to be one of the most commonly used medical tests in modern medicine. Its utility in the diagnosis of a myriad of cardiac pathologies ranging from myocardial ischemia and infarction to syncope and palpitations has been invaluable to clinicians for decades. The accuracy of the ECG depends on the condition being tested. A heart problem may not always show up on the ECG. Some heart conditions never produce any specific ECG changes. ECG leads are attached to the body while the patient lies flat on a bed or table.
 ### Web RTC
+WebRTC (Web Real-Time Communication) is a collection of communications protocols and application programming interfaces that enable real-time communication over peer-to-peer connections. This allows web browsers to not only request resources from backend servers, but also real-time information from browsers of other users. 
 
 <h1 name="title5">Team members list and contribution</h1>
 Please from the link for [detailed information](https://github.com/keli8990/ELEC5622/wiki/Team).
