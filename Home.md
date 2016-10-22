@@ -38,6 +38,15 @@ To meet the user’s demand, the system needs to have two different access to en
 
 
 <h1 name="title3">Features</h1>
+The client end
+-get e-health data from Arduino services' sensers
+-transfer and store the data into the database
+
+The user end
+-patients and doctors are able to log in seperately
+-patients and doctors can have a one-to-to video call
+-if the e-Health data is beyond one 
+
 
 <h1 name="title4">Technical Overview</h1>
 There are two main technologies used in the project, one of them is the e-Health Sensor Platform with Arduino Shield, another is the Web RTC.
