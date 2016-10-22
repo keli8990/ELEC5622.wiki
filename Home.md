@@ -45,15 +45,15 @@ The client end
 
 The server end
 * handle the request from the client end and store the e-health data into the database
-*provide the front end webpage for 2 roles to log in  where the patient is logged as user and doctor is logged as doc
-*doc will be able to see all the information of the user
-*users are able to update their profile
-*the server end provides a one-to-to video call between doc and user
-*if the e-Health data is beyond one set range, the data will turn into red whereas it will turn into green.
-*every single attribute from one user can be shown as a line chart over time and is able to be exported as a format of excel.
-*provide an appointment service for users for the following medical diagnoses.
-*provide a lifestyle news page for the users to get the related health news.
-*provide a message box for users and docs to communicate.
+* provide the front end webpage for 2 roles to log in  where the patient is logged as user and doctor is logged as doc
+* doc will be able to see all the information of the user
+* users are able to update their profile
+* the server end provides a one-to-to video call between doc and user
+* if the e-Health data is beyond one set range, the data will turn into red whereas it will turn into green.
+* every single attribute from one user can be shown as a line chart over time and is able to be exported as a format of excel.
+* provide an appointment service for users for the following medical diagnoses.
+* provide a lifestyle news page for the users to get the related health news.
+* provide a message box for users and docs to communicate.
 
 
 
