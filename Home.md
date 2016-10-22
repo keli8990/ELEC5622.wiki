@@ -40,12 +40,20 @@ To meet the user’s demand, the system needs to have two different access to en
 <h1 name="title3">Features</h1>
 The client end
 -get e-health data from Arduino services' sensers
--transfer and store the data into the database
+-transfer the data into the database in the format of Restful
 
-The user end
--patients and doctors are able to log in seperately
--patients and doctors can have a one-to-to video call
--if the e-Health data is beyond one 
+The server end
+-handle the request from the client end and store the e-health data into the database
+-provide the front end webpage for 2 roles to log in  where the patient is logged as user and doctor is logged as doc
+-doc will be able to see all the information of the user
+-users are able to update their profile
+-the server end provides a one-to-to video call between doc and user
+-if the e-Health data is beyond one set range, the data will turn into red whereas it will turn into green.
+-every single attribute from one user can be shown as a line chart over time and is able to be exported as a format of excel.
+-provide an appointment service for users for the following medical diagnoses.
+-provide a lifestyle news page for the users to get the related health news.
+-provide a message box for users and docs to communicate.
+
 
 
 <h1 name="title4">Technical Overview</h1>
