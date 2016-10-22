@@ -1,5 +1,5 @@
 # Team members list and contribution
-## Team members:
+## Team members
 * 450419292 - Kejin Li
 * 450429811 - Hongyang Nong
 * 440107794 - Wei Wei
