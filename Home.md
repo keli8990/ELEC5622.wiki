@@ -40,11 +40,11 @@ To meet the user’s demand, the system needs to have two different access to en
 <h1 name="title3">Features</h1>
 <br >
 The client end
-*get e-health data from Arduino services' sensers
-*transfer the data into the database in the format of Restful
+* get e-health data from Arduino services' sensers
+* transfer the data into the database in the format of Restful
 
 The server end
-*handle the request from the client end and store the e-health data into the database
+* handle the request from the client end and store the e-health data into the database
 *provide the front end webpage for 2 roles to log in  where the patient is logged as user and doctor is logged as doc
 *doc will be able to see all the information of the user
 *users are able to update their profile
