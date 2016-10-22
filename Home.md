@@ -51,7 +51,7 @@ The server end
 * the server end provides a one-to-to video call between doc and user
 * if the e-Health data is beyond one set range, the data will turn into red whereas it will turn into green.
 * every single attribute from one user can be shown as a line chart over time and is able to be exported as a format of excel.
-* provide an appointment service for users for the following medical diagnoses.
+* provide an appointment service for users for the following medical diagnoses and doc can see this appointment from his calendar.
 * provide a lifestyle news page for the users to get the related health news.
 * provide a message box for users and docs to communicate.
 
