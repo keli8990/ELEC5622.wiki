@@ -49,6 +49,7 @@ Major components of WebRTC include:
 * `getUserMedia`, which allows a web browser to access the camera and microphone and to capture media.
 * `RTCPeerConnection`, which sets up audio/video calls.
 * `RTCDataChannel`, which allow browsers to share data via peer-to-peer.
+<br>
 The WebRTC API also includes a statistics function:
 * `getStats`, which allows the web application to retrieve a set of statistics about WebRTC sessions. 
 
