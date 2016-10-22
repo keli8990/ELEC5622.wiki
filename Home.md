@@ -38,9 +38,10 @@ To meet the user’s demand, the system needs to have two different access to en
 
 
 <h1 name="title3">Features</h1>
+<br >
 The client end
 *get e-health data from Arduino services' sensers
-*transfer the data into the database in the format of Restful<br ><br >
+*transfer the data into the database in the format of Restful<br >
 
 The server end
 *handle the request from the client end and store the e-health data into the database
