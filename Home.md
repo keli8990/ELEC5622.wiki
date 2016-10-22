@@ -24,6 +24,7 @@ The recording function provided by WebRTC, this allows doctors is able to view p
 <h1 name="title3">Features</h1>
 
 <h1 name="title4">Technical Overview</h1>
+There are two main technology used in the project, one of them is the e-Health Sensor Platform with Arduino Shield, another is the Web RTC.
 ### Arduino e-Health Kit
 
 ### Web RTC
