@@ -60,3 +60,7 @@ The WebRTC API also includes a statistics function:
 Please from the link for [detailed information](https://github.com/keli8990/ELEC5622/wiki/Team).
 
 <h1 name="title6">Conclusion of project</h1>
+The project basically fulfills all requirements by utilizig the knowledge learnt in the ELEC5622. It designs WebRTC, although still being only some basic functions, could already satisfy patients and doctors' needs, and it provides an effective method of remote diagnosis for doctors. Furthermore, the e-Health data collected by Arduino shield would display on website by graphics processing, which could help patients to get a better picture of their health condition.
+Performance and stability of the whole system has been tested and some problems occurred in the development process have also been addressed.<br><br>
+
+Although the project implements the basic ideas, further research is still needed regarding its application. It only can test two types of biomedical signals,such as HR, SC. We hope that if there are more biomedical signals could be tested through the project in the future. It would be widely used in our lives.
