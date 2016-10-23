@@ -9,14 +9,14 @@
 ## Individual contribution
 
 **Hongyang Nong** <br>
+In performing my part of project, I had to take the help and guideline of some respected persons, who deserve our greatest gratitude. The completion of this project gives me much Pleasure. I would like to show my gratitude to my teammates, especially Keijin Li. I would also like to expand my deepest gratitude to all those who have directly and indirectly guided me in finishing this project.<br><br>
 In conclusion, I have done the following contribution in this E-Health Monitor by WebRTC project:
 * Parts of the project proposal writing
 * Arduino e-Health kit test
 * Calendar and users' appointment system design and achieve
 * Parts of the final documentation writing
 * UI and front page adjustment
-* Functional testing and Component interface testing <br><br>
-In performing my part of project, I had to take the help and guideline of some respected persons, who deserve our greatest gratitude. The completion of this project gives me much Pleasure. I would like to show my gratitude to my teammates, especially Keijin Li. I would also like to expand my deepest gratitude to all those who have directly and indirectly guided me in finishing this project.
+* Functional testing and Component interface testing
 
 **Wei Wei** <br>
 In conclusion, I have done the following contribution in this E-Health Monitor by WebRTC project:
@@ -26,3 +26,4 @@ In conclusion, I have done the following contribution in this E-Health Monitor b
 * Arduino e-Health kit test
 * UI and front page adjustment
 * Functional testing and integration testing
+***
