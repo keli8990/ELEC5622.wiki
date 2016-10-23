@@ -40,21 +40,47 @@ For doctors:
 
 <h1 name="title3">Features</h1>
 <br >
-The client end
-* get e-health data from Arduino services' sensers
-* transfer the data into the database in the format of Restful
+Client Data Calculation
+* Each time a piece of bio information is detected from Arduino sensor it will be analysed and calculated mathematically to get relevant max, min, variance num etc.
 
-The server end
-* handle the request from the client end and store the e-health data into the database
-* provide the front end webpage for 2 roles to log in  where the patient is logged as user and doctor is logged as doc
-* doc will be able to see all the information of the user
-* users are able to update their profile
-* the server end provides a one-to-to video call between doc and user
-* if the e-Health data is beyond one set range, the data will turn into red whereas it will turn into green.
-* every single attribute from one user can be shown as a line chart over time and is able to be exported as a format of excel.
-* provide an appointment service for users for the following medical diagnoses and doc can see this appointment from his calendar.
-* provide a lifestyle news page for the users to get the related health news.
-* provide a message box for users and docs to communicate.
+Client Data Storing
+* After calculation the calculated data will be stored in the format of csv.
+
+Data Transferring
+* The calculated data will be transferred to server end via sending a RESTful POST request.
+* The server will handle the POST request and insert the data into DB.
+
+Login
+* The server will provide a front end that to be accessed via username and password by two roles, namely User and Doc.
+
+User Profile
+* User is able to see and update his own user profile 
+
+User Bio Information
+* User is able to see his own bio information
+* Doc is able is see the profile and bio information of all Users
+
+Small Talk
+* User is able to leave a comment for Doc for communication
+
+Bio Information Classification
+* The bio information will be classified to different color groups base on its number and shown to both User and Doc.
+
+Bio Information Chart
+* Each attribute of the bio information will be shown to both User and Doc via the representation of line chart according to the timeline.
+
+Data Export
+* Both user profile and user bio information can be exported in the format of excel.
+
+News
+* The lifestyle and fitness news pages will be published to User and Doc for viewing.
+
+Appointment
+* The User can make the appointment for the Doc between a certain timeframe. 
+* The appointment will be shown on the calendar of the Doc.
+
+Video Call
+* The video call can be made between User and Doc for visual diagnosis.
 
 
 
