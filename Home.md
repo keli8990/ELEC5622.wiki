@@ -20,21 +20,22 @@ The recording function provided by WebRTC, this allows doctors is able to view p
 `e-Health kit` `WebRTC` `Biological signal` `Remote diagnostics`
 
 <h1 name="title2">Requirements</h1>
-To meet the user’s demand, the system needs to have two different access to entering in, one for the doctor, the other for ordinary users. Users who log in as different identities can enter in different main interfaces to get different functions.<br ><br >
- For doctors:
-* Enter the login system according to the username, password and doctor identity.
-* View information for all users who the doctor are responsible for, including personal basic information, symptoms description and health data records.
-* A small talk session can be built to communicate with users.
-* Check out appointments schedule in the personal calendar.
+The identities of the system user have two types, the doctor and the ordinary user. Users who log in as different identities have different function requirements.<br ><br >
+For doctors:
+* Login the system by the personal username, password and doctor identity to get corresponding patient information.
+* The information of every patient should be provided, including personal basic information, symptoms description and health data records.
+* A small talk session can be built to help doctor communicate with users.
+* The appointments with patients should be shown in the system to remind doctor to communicate with patients on time.
+
 
 <br>
  For ordinary users:
-* Enter the login system according to the username, password and user identity.
-* Personal health data, heart rate and skin conductivity data from galvanic skin response sensor, can be recorded and stored in the database.
-* View personal basic information and health parameters, highlight the abnormal parameters.
-* Some recommendations and news for personal health and related health data.
-* Update own information and data.
-* Have a small talk with the doctor.
+* Login system according to the username, password and user identity to get own health information.
+* Personal basic information and health data can be recorded and update. 
+* Users can catch the abnormal health data.
+* A small talk with the doctor can be requested.
+* Users can make an appointment with a doctor.
+
 
 
 <h1 name="title3">Features</h1>
