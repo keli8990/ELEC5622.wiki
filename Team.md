@@ -8,3 +8,11 @@
 
 ## Individual contribution
 
+**Hongyang Nong** <br>
+In conclusion, I have done the following contribution in this E-Health Monitor by WebRTC project:
+* Parts of the project proposal writing
+* Arduino e-Health kit test
+* Calendar and users' appointment system design and achieve
+* Parts of the final documentation writing
+* UI and front page adjustment
+* Functional testing and Component interface testing
