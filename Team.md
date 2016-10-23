@@ -20,7 +20,6 @@ In conclusion, I have done the following contribution in this E-Health Monitor b
 **Wei Wei** <br>
 In conclusion, I have done the following contribution in this E-Health Monitor by WebRTC project:
 * Refinement of project proposal 
-* Calendar and users' appointment system design and achieve
 * Design User Bio Feature Export as Excel and implementation
 * Final documentation editing
 * Arduino e-Health kit test
