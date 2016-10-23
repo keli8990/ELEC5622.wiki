@@ -27,3 +27,14 @@ In conclusion, I have done the following contribution in this E-Health Monitor b
 * UI and front page adjustment
 * Functional testing and integration testing
 
+**Keqi Shi**<br>
+I feel honored to have the opportunity to complete this project with my teammates. In the completion of some function modifications, I got much enthusiastic help and guidance from other teammates, especially Kejin Li and Hongyan Nong. I would like to make a sincere appreciation for every teammate to help me finish this project.<br><br>
+In the E-Health Monitor by WebRTC project, the contribution I have done is shown in following:
+* Parts of the project proposal writing
+* Collection of news about lifestyle and fitness, display news in the system
+* Functional testing and data transfer testing
+* UI and front page adjustment
+* Parts of the final documentation writing
+
+
+
