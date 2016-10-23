@@ -36,5 +36,14 @@ In the E-Health Monitor by WebRTC project, the contribution I have done is shown
 * UI and front page adjustment
 * Parts of the final documentation writing
 
+**Tian Wu**<br>
+In the group, our teammates are very excellent, especially Keijin, Wei Wei and Hongyang Nong. I have learnt a lot knowledge from them. I really appreciate that they helped and guided me to complete the project.<br><br>
+In conclusion, I have done the following contribution in this E-Health Monitor by WebRTC project:
+* Parts of the project proposal writing
+* Parts of the final documentation writing
+* Collection of news about fitness
+* set abnormal value to show different colours 
+
+
 
 
