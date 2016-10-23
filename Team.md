@@ -26,4 +26,4 @@ In conclusion, I have done the following contribution in this E-Health Monitor b
 * Arduino e-Health kit test
 * UI and front page adjustment
 * Functional testing and integration testing
-***
+
