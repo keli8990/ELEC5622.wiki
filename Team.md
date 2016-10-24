@@ -44,6 +44,14 @@ In conclusion, I have done the following contribution in this E-Health Monitor b
 * Collection of news about fitness
 * set abnormal value to show different colours 
 
+**Kejin Li**<br> 
+* Build up the whole framework, including both client and server sides
+* Integrate WebRTC and Medical System
+* Most UserInterface (comment with "First commit")
+* Design of DataBase
+* Adruino kit program
+* Collect data
+* Connect Arduino with computer 
 
 
 
