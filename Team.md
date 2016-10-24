@@ -32,7 +32,7 @@ I feel honored to have the opportunity to complete this project with my teammate
 In the E-Health Monitor by WebRTC project, the contribution I have done is shown in following:
 * Parts of the project proposal writing
 * Collection of news about lifestyle and fitness, display news in the system
-* Functional testing and data transfer testing
+* Functional testing and e-Health kit testing
 * UI and front page adjustment
 * Parts of the final documentation writing
 
